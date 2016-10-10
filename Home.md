@@ -46,3 +46,8 @@ $ git pull origin master
 $ git push origin master
 Contact GitHub API Training Shop Blog About
 © 2016 GitHub, Inc. Terms Privacy Security Status Help
+
+もしvimに入ってしまって抜け出したかったら
+
+esc押してから$;q!
+
