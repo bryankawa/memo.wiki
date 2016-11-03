@@ -23,5 +23,5 @@ car2 = Car.new("GT-R", "赤")
 <br><br>
 ``
 bin/rails c ->　Blog.first -> bp -> bp.title →　bp.id
-``
+``<br>
 firstメソッドは、配列の最初の要素を返します。配列が空のときはnilを返します。
