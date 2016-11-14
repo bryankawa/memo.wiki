@@ -18,3 +18,5 @@ Date.today - 7 ＃本日の七日前
 week_ago = Date.today - 7  
 
 InstaUser.official.where("created_at >= ?", weekago.strftime("%Y-%m-%d")) #
+
+インデントを入れるとき・・・内包、分岐とループ！！
