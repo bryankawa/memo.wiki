@@ -14,10 +14,10 @@ pull request(プルリク)する　　
 ```
 $git status  #変更されたファイルを確認
 $git diff   #変更の中身を確認
-$git status  
+$git status  #念のためもう一度ファイルを確認
 $git add lib/tasks/slack.rake #プッシュしたいファイルを選択  
-$git status  
+$git status  #プッシュされたファイルがちゃんとプッシュされているか確認。（ファイルの表示がなければ成功）
 $git commit -m "週間KPI通知の仕組みを追加"  #コミットする。作業した内容を記載する
-$git branch  ＃？？
-$git push origin weekly-kpi-report　　＃プッシュする（最後はブランチ名）
+$git branch  ＃ブランチの一覧を確認
+$git push origin weekly-kpi-report　　＃プッシュする（最後はプッシュする先のブランチ名）
 ```
