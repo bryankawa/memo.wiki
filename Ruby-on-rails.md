@@ -1,7 +1,9 @@
 ```
 raise "test"  #通っているか確認する（わざとエラーを出す）
 ```
-
+```
+raise 確認したい変数.inspect
+```
 
 sublimeにコードを記述する前にターミナルで実験すること。成功したらsublimeに記述。  
 bin/rails c  
