@@ -7,3 +7,5 @@ alertコマンドを入力すると飛んだところで警告がでる。
 ``
 alert 確認したい変数.inspect
 ``
+
+リンクで右クリックー＞別のタグでリンクを開くー＞中身全てコピーー＞ファイルに保存（保存場所はfile:///Users/kawakamikenta/works/tmp/js/libs/swiper.jquery.min.js?1454281670であればworks/tmp/js/libsに保存）ー＞作業中のコードにその部分に”/”をとる。
