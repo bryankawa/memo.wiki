@@ -10,7 +10,7 @@ $git checkout -b ブランチ名
 $git branch  
 $git push origin ブランチ名    
 ```
-puｓｈする　　
+pushする　　
 ```
 $git status  #変更されたファイルを確認
 $git diff   #変更の中身を確認
