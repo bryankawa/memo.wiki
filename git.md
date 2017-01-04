@@ -21,3 +21,6 @@ $git commit -m "週間KPI通知の仕組みを追加"  #コミットする。作
 $git branch  ＃ブランチの一覧を確認
 $git push origin weekly-kpi-report　　＃プッシュする（最後はプッシュする先のブランチ名）
 ```
+
+resetの記事  
+http://qiita.com/annyamonnya/items/d845597606fbabaabcad
