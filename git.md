@@ -22,5 +22,5 @@ $git branch  ＃ブランチの一覧を確認
 $git push origin weekly-kpi-report　　＃プッシュする（最後はプッシュする先のブランチ名）
 ```
 
-resetの記事  
-http://qiita.com/annyamonnya/items/d845597606fbabaabcad
+基本的なコマンドの記事  
+http://qiita.com/2m1tsu3/items/6d49374230afab251337#revert
