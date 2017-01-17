@@ -25,4 +25,9 @@ $git push origin weekly-kpi-report　　＃プッシュする（最後はプッ�
 基本的なコマンドの記事  
 http://qiita.com/2m1tsu3/items/6d49374230afab251337#revert  
 
-[Differences between "commit" and "push"](http://stackoverflow.com/questions/2745076/what-are-the-differences-between-git-commit-and-git-push)
+[Differences between "commit" and "push"](http://stackoverflow.com/questions/2745076/what-are-the-differences-between-git-commit-and-git-push)  
+
+#####改行コードを無視してdiffを開く
+```
+$ git diff -w
+```
