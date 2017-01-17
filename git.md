@@ -22,7 +22,7 @@ $git branch  ＃ブランチの一覧を確認
 $git push origin weekly-kpi-report　　＃プッシュする（最後はプッシュする先のブランチ名）
 ```
 
-基本的なコマンドの記事  
+#####基本的なコマンドの記事  
 http://qiita.com/2m1tsu3/items/6d49374230afab251337#revert  
 
 [Differences between "commit" and "push"](http://stackoverflow.com/questions/2745076/what-are-the-differences-between-git-commit-and-git-push)  
