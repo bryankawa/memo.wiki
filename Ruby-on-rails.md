@@ -32,4 +32,7 @@ date = DateTime.now.utc, to = date と定義している。
 
 インデントを入れるときの注意事項・・・内包、分岐とループ！！
 
-一つのページに対して一つのアクション！！！
+一つのページに対して一つのアクション！！！  
+  
+redirect_toとrenderの違い  
+http://blog.nest-online.jp/9028
