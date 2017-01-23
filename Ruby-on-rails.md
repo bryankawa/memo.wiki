@@ -35,4 +35,7 @@ date = DateTime.now.utc, to = date と定義している。
 一つのページに対して一つのアクション！！！  
   
 redirect_toとrenderの違い  
-http://blog.nest-online.jp/9028
+http://blog.nest-online.jp/9028  
+  
+blank? nil? empty?  
+http://blog.nest-online.jp/9040
