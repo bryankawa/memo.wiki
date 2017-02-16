@@ -40,7 +40,8 @@ http://blog.nest-online.jp/9028
 blank? nil? empty?  
 http://blog.nest-online.jp/9040
 
-新しいプロジェクトを立ち上げる時。  
+**新しいプロジェクトを立ち上げる時。**  
+    
 $rails new プロジェクト名  
 この後にbundle installを入力するように求められるが、bundle install はグローバル環境に影響を及ぼすから使ってはいけない。  
 使うのはこれ
