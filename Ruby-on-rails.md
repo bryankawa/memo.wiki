@@ -57,3 +57,10 @@ bin/rails s -p 3001
 最後に入力した数字（今回は"3001")で番号を指定する。  
 こうすれば別プロジェクトと同時にそれぞれのサーバーを立ち上げることができる。  
 **bundle installしたら必ずローカルサーバーを再起動すること！**
+
+**Gem追加**  
+***$gem installをしてはいけない！！***  
+GemファイルにGemを追加したらbundle installをしよう。  
+
+ここでbundle installをしたらだめなのでは！？と思うかもしれないけど、一番最初にbundle install --pathをやっていればローカルのファイルにbundleを  
+取り入れているのでそのファイル内でbundle　installをしても問題なくなる。なぜなら最初はファイルにbundleが入っていないためグローバル環境にbundle installをしてしまうからだ。ローカル環境にbundleがあれば、bundle installしたらローカル環境に働くため何回やっても問題ない。  
