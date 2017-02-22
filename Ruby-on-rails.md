@@ -64,3 +64,6 @@ GemファイルにGemを追加したらbundle installをしよう。
 
 ここでbundle installをしたらだめなのでは！？と思うかもしれないけど、一番最初にbundle install --pathをやっていればローカルのファイルにbundleを  
 取り入れているのでそのファイル内でbundle　installをしても問題なくなる。なぜなら最初はファイルにbundleが入っていないためグローバル環境にbundle installをしてしまうからだ。ローカル環境にbundleがあれば、bundle installしたらローカル環境に働くため何回やっても問題ない。  
+  
+  
+新しいDBを作ったがrails cでActive Record::NoDataBaseErrorがでたのでrake db::createを実行したら解決。
