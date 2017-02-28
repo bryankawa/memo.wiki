@@ -51,3 +51,9 @@ Contact GitHub API Training Shop Blog About
 
 esc押してから$;q!
 
+
+コマンド | 内容
+--- | ---
+command + l | オムニバーにフォーカスする  
+オムニバーにてecs | aa
+
