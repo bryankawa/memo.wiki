@@ -66,4 +66,25 @@ GemファイルにGemを追加したらbundle installをしよう。
 取り入れているのでそのファイル内でbundle　installをしても問題なくなる。なぜなら最初はファイルにbundleが入っていないためグローバル環境にbundle installをしてしまうからだ。ローカル環境にbundleがあれば、bundle installしたらローカル環境に働くため何回やっても問題ない。  
   
   
-新しいDBを作ったがrails cでActive Record::NoDataBaseErrorがでたのでrake db::createを実行したら解決。
+新しいDBを作ったがrails cでActive Record::NoDataBaseErrorがでたのでrake db::createを実行したら解決。  
+  
+`newメソッド`は空のお弁当箱を生成する。　　
+　　
+`form_for`で学んだこと。
+```
+= form_for @bp do |f|
+  h1 title
+  = f.text_field :title  #@bpによりname属性=blog_post　が含まれている
+  h2 content
+  = f.content_field :content
+  br
+  = f.submit "Create"
+```
+  
+controller  
+```
+@bp = BlogPost.new
+@bp.title = params[:blog_post][:title]  #[:blog_post]=name属性 
+@bo.content = params[:blog_post][:content]
+           :
+```
