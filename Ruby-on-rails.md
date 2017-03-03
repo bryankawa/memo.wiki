@@ -68,8 +68,8 @@ GemファイルにGemを追加したらbundle installをしよう。
   
 新しいDBを作ったがrails cでActive Record::NoDataBaseErrorがでたのでrake db::createを実行したら解決。  
   
-`newメソッド`は空のお弁当箱を生成する。　　
-　　
+`newメソッド`は空のお弁当箱を生成する。  
+  
 `form_for`で学んだこと。
 ```
 = form_for @bp do |f|
