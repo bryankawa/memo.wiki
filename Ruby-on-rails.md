@@ -88,3 +88,23 @@ controller
 @bo.content = params[:blog_post][:content]
            :
 ```
+
+**rails consoleの使い方**  
+例えば以下のコードがあったとする
+```
+def create
+  @bp = BlogPost.new
+  @bp.title = params[:blog_post][:title]
+  @bp.content = params[:blog_post][:title]
+  @bp.save
+  redirect_to blog_post_path(@bp.id)
+end
+```
+このコードでsaveが機能していそうだなと思った時、consoleで実験をする。
+```
+$ @bp = BlogPost.new
+$ @bp.title = "test"
+$ @bp.content = "testtest"
+$ @bp.save  #trueが返ってきたら機能している、もしくはfalseだったら機能していないので`$ @bp.id = 1`みたいなことをして
+　　　　　　　　　　　　　　　　　　　　　　　　　　　どのようにしたらtrueが返ってくるか探る。
+```
