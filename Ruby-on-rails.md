@@ -108,3 +108,12 @@ $ @bp.content = "testtest"
 $ @bp.save  #trueが返ってきたら機能している、もしくはfalseだったら機能していないので`$ @bp.id = 1`みたいなことをして
 　　　　　　　　　　　　　　　　　　　　　　　　　　　どのようにしたらtrueが返ってくるか探る。
 ```
+  
+**rails cからレコード追加**  
+```
+$bc = BlogComment.new  
+$bc.blog_post_id = 1500   
+$bc.insta_user_id = 4
+$bc.desc = "test"
+$bc.save!
+```
