@@ -119,7 +119,7 @@ $ bc.save!
 ```
 createを使った場合（こっちの方が一般的？）  
 ```
-BlogComment.create(:blog_post_id => 110, :insta_user_id=> 4, :desc=> "test")
+$ BlogComment.create(:blog_post_id => 110, :insta_user_id=> 4, :desc=> "test")
 ```
 上記のコードを回数を決めてループさせる。  
 ```
