@@ -111,9 +111,23 @@ $ @bp.save  #trueが返ってきたら機能している、もしくはfalseだ�
   
 **rails cからレコード追加**  
 ```
-$bc = BlogComment.new  
-$bc.blog_post_id = 1500   
-$bc.insta_user_id = 4
-$bc.desc = "test"
-$bc.save!
+$ bc = BlogComment.new  
+$ bc.blog_post_id = 1500   
+$ bc.insta_user_id = 4
+$ bc.desc = "test"
+$ bc.save!
 ```
+createを使った場合（こっちの方が一般的？）  
+```
+BlogComment.create(:blog_post_id => 110, :insta_user_id=> 4, :desc=> "test")
+```
+上記のコードを回数を決めてループさせる。  
+```
+$ count = 100
+$ until count == 0
+$ BlogComment.create(:blog_post_id => 110, :insta_user_id=> 4, :desc=> "test"+count.to_s)
+$ count -= 1
+$ end
+```
+なお、３行目の"test"の後ろに+count.to_sをつけたのは同じコメントを投稿できないという制限があるアプリの制限を避ける為に追加した。  
+そういう制限がなく、まったく同じコメントを投稿したければ不要。
