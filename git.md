@@ -30,4 +30,15 @@ http://qiita.com/2m1tsu3/items/6d49374230afab251337#revert
 #####改行コードを無視してdiffを開く
 ```
 $ git diff -w
+```  
+`git pull origin master`を使う時はmasterブランチにいる必要がある。  
+```
+$ git b #今いるブランチの確認
+$ git checkout master
+$ git pull origin master
+```
+↓これは何？？（メモ）
+```
+$ git l #ログを確認
+$ git reset --hard 62980c539efb73116972acd37b36647ab91f39b9 #hard以降ログのコピペ
 ```
