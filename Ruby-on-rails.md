@@ -134,3 +134,5 @@ $ end
   
 `.methods`→使えるメソッドを確認するコマンド（rails c で使う）  
 使用例）　`SlackApi::NotifyJob.methods`
+  
+  https://qiita.com/jnchito/items/056325421b7e36f02335
